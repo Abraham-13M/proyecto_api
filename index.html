@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Dragon Ball Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <img src="XZ5Q.gif" alt="dragon" class="dragon-gif">
+    <h1> Enciclopedia Z</h1>
+
+    <!-- BUSCADOR -->
+    <input type="text" id="busqueda" placeholder="Escribe un personaje...">
+    <button onclick="buscarPersonaje()">Buscar</button>
+
+    <!-- SELECTOR -->
+    <select id="selector" onchange="buscarPorSelect()">
+      <option value="">Selecciona un personaje</option>
+    </select>
+
+    <!-- RESULTADO -->
+    <div id="resultado"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

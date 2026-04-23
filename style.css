@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: url("son-goku-dragon-ball-z-minimal-4k-po.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+}
+
+.container {
+  text-align: center;
+  padding: 30px;
+}
+
+h1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.dragon-gif {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+}
+
+input, select {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  margin: 5px;
+  width: 200px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  background: #ff6600;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #cc5200;
+}
+
+/* TARJETA */
+.card {
+  background: white;
+  color: black;
+  margin: 100px auto;
+  padding: 100px;
+  border-radius: 20px;
+  width: 580px;
+  max-width: 100%;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+
+
+/* IMAGEN MÁS PEQUEÑA */
+.card img {
+  width: 250px;
+  height: 250px;
+  object-fit: contain;
+  display: block;
+  margin: 10px auto;
+}
+.card p {
+  line-height: 1.4;
+  text-align: left;
+}
